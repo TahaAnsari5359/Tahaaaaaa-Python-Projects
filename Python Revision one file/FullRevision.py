@@ -145,6 +145,18 @@ print(txt_to_read)
 
 # ---------------------------- object orianted programming (oop)---------------
 
+class Employee:
+    def __init__(self,name,id):
+        self.name = name
+        self.id = id
+
+
+e1 = Employee("Taha",1)
+print(e1.name)
+print(e1.id)
+
+
+
 
 
 
