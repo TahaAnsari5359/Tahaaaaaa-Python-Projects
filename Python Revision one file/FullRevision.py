@@ -1,3 +1,4 @@
+
 #--------------------comments in python--------------------#
 
 # Hiii this is a single line comment in python
@@ -66,3 +67,86 @@ print(type(listss))
 
 
 # ---------------------------- Dictionaries ---------------------
+
+
+my_dict = {"Taha":18, "aff":21, "adin":10,}
+print(my_dict["Taha"])
+my_dict["Taha"] = "22"
+print(f"Updated Dict Name{my_dict}")
+
+print(my_dict.keys())
+print(my_dict.values())
+
+
+# ----------------------------- If-Else-Elif Statements------------------
+
+taking_input = int(input("Enter number: "))
+if taking_input >= 18:
+    print("you can get Driving license")
+elif taking_input <18:
+    print("Sorry You cannot get license")
+
+else:
+    print("Something went wrong")
+
+
+# -------------------------------- Loops in python -----------------------------
+
+
+for i in range(0,100):
+    print(i)
+
+# Iterating list
+for item in nums:
+    print(item)
+
+#while loop
+
+i = 1
+while (i<=5):
+    print(i)
+    i+=1
+
+
+# ------------------------------- Functions ---------------------------
+
+def avg(num1 , num2):
+    return (num1 + num2/ 2)
+    
+print(avg(2,3))
+# --------------------------------- Strings----------------------
+
+#String slicing
+string1 = "Hii this is me Taha"
+print(string1[0:5])
+print(string1[-2:])
+print(string1[:-2])
+
+print(string1.capitalize())
+print(string1.find("i"))
+
+print(string1.replace("this","that"))
+
+# ---------------------------------- File IO --------------------------------
+
+# writing on a file
+file1 = open("taha.txt","wb")
+print(file1.mode)
+print(file1.name)
+file1.write(bytes("Hii this is mee Taha","UTF-8"))
+file1.close()
+
+#reading on a file
+
+file2 = open("taha.txt","r+")
+txt_to_read = file2.read()
+print(txt_to_read)
+
+
+# ---------------------------- object orianted programming (oop)---------------
+
+
+
+
+
+
